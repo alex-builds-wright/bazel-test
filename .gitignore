@@ -1,0 +1,8 @@
+# Bazel
+/bazel-*
+.bazelrc.user
+
+# IDE
+.idea/
+.vscode/
+*.swp

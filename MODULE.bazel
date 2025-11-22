@@ -1,0 +1,10 @@
+# Minimal Bazel module to reproduce git proxy issue in Claude Code Web
+# This will trigger fetching from Bazel Central Registry (BCR) via git
+
+module(
+    name = "proxy_repro",
+    version = "0.0.1",
+)
+
+# This dependency will require fetching from BCR
+bazel_dep(name = "rules_cc", version = "0.0.9")
