@@ -8,3 +8,9 @@ module(
 
 # This dependency will require fetching from BCR
 bazel_dep(name = "rules_cc", version = "0.0.9")
+
+# Local override to avoid fetching from BCR
+local_path_override(
+    module_name = "rules_cc",
+    path = "third_party/rules_cc",
+)
